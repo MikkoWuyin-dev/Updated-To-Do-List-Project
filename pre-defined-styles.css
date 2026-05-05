@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  box-sizing: border-box;
+  appearance: none;
+  list-style: none;
+  text-decoration: none;
+}
+
+:root {
+  --color-yellow: #FFB627;
+  --btn-bg-color: #2F0601;
+  --color-dark: #222;
+  --color-light: #f5f5f5;
+
+  --card-border-radius: 15px;
+  --btn-border-radius: 6px;
+
+  --transition: all 300ms ease;
+}
+
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+button, input, textarea, label, :placeholder-shown {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+
+  &:hover {
+    box-shadow: 0 0.2rem 0.8rem rgba(34, 34, 34, 0.11);
+    z-index: 10;
+  }
+}
+
+/* ========== UTILITY CLASSES =========== */
+.flex {
+  display: flex;
+  align-items: center;
+}
+
+.grid {
+  display: grid;
+}
+
+.flex-between {
+  justify-content: space-between;
+}
+
+.two-col_85 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem;
+  width: 85%;
+  margin: 3rem auto;
+}
+
+.three-col_85 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0.8rem;
+  width: 85%;
+  margin: 3rem auto;
+}
+
+.btn {
+  padding: 0.8rem 1.8rem;
+  border-radius: var(--btn-border-radius);
+  border: 1px solid transparent;
+  color: var(--color-light);
+  background-color: var(--btn-bg-color);
+  transition: var(--transition);
+
+  &:hover {
+    background-color: transparent;
+    border-color: var(--btn-bg-color);
+    color: var(--btn-bg-color);
+  }
+}
+
+.btn-black {
+  background-color: #222;
+  color: #f5f5f5;
+  padding: 0.5rem 1rem;
+  border: .5px solid transparent;
+
+  &:focus-within {
+    background-color: aliceblue;
+    color: #222;
+    border: .5px solid #222;
+  }
+}
+
+.btn-yellow {
+  padding: 0.5rem 1rem;
+  background-color: var(--color-yellow);
+  border: 1px solid transparent;
+  color: #222;
+
+  &:hover, &:focus {
+    background-color: transparent;
+    border-color: #222;
+  }
+}
+
+.container {
+  width: 95%;
+  margin: 1.5rem auto;
+  padding: 1.5rem 2rem;
+  background-color: #eaf1f8;
+  border-radius: var(--card-border-radius);
+}
+
+.card {
+  padding: 1.5rem 2rem;
+  background-color: #eaf1f8;
+  border-radius: var(--card-border-radius);
+}

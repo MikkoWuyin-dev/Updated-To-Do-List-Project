@@ -1,0 +1,190 @@
+main {
+  text-align: center;
+}
+
+.to-do-app {
+  width: 45%;
+  gap: 1rem;
+  grid-template-columns: min-content 1fr max-content max-content;
+  align-items: center;
+}
+
+.to-do-app .filter-menu-btn {
+  width: 1.8rem;
+  align-items: center;
+  position: relative;
+}
+
+.to-do-app button img {
+  width: 100%;
+  position: absolute;
+  top: -0.85rem;
+  left: -0.1rem;
+}
+
+.overlay {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  display: none;
+}
+
+.overlay.show {
+  display: initial;
+}
+
+.overlay .filter-options {
+  text-align: left;
+  background-color: aliceblue;
+  position: absolute;
+  top: 5.8rem;
+  left: 15.35rem;
+  z-index: 2;
+  width: fit-content;
+  padding: 0.5rem 1.5rem 1.5rem 1rem;
+  border-radius: 0 1.5rem 1.5rem 1.5rem;
+  box-shadow: 0 8px 10px #6e6e6e17;
+}
+
+.overlay .filter-options .option {
+  width: 100%;
+  padding: 0.4rem 1.2rem;
+  user-select: none;
+  cursor: pointer;
+  border-radius: 1rem;
+
+  &:hover {
+    background-color: rgba(189, 222, 250, 0.331);
+  }
+}
+
+.err-msg {
+  display: none;
+  color: red;
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 0 auto;
+}
+
+.err-msg.show {
+  display: block;
+}
+
+.task-input {
+  padding: 0.5rem 1rem;
+  border: 2px solid transparent;
+
+  &:hover, &:focus-within {
+    border-color: var(--color-yellow);
+  }
+}
+
+.list-container, .to-do-app {
+  width: 65%;
+}
+
+.list-container .current-filter-span {
+  display: block;
+  text-align: left;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #6e6e6e;
+  margin-bottom: 0.6rem;
+  display: none;
+}
+
+.list-container .current-filter-span.show {
+  display: block;
+}
+
+.list-container .empty-msg {
+  width: 100%;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #616161c1;
+  background-color: transparent;
+  display: none;
+}
+
+.list-container .empty-msg.show {
+  display: initial;
+}
+
+.list-container p {
+  text-align: left;
+  padding: 0.4rem 0.8rem;
+  background-color: #fefefe;
+  margin-bottom: 0.3rem;
+  grid-template-columns: 1fr max-content max-content max-content;
+  gap: 2.5rem;
+  align-items: center;
+  cursor: pointer;
+
+  &:hover {
+    background-color: #fefefe8f;
+  }
+}
+
+.list-container p .task-date, button {
+  user-select: none;
+}
+
+.list-container p .task-date {
+  font-size: 0.8rem;
+  font-weight: 500;
+  margin-right: -1rem;
+}
+
+.list-container p button {
+  height: 100%;
+  padding: 0.3rem 0.8rem;
+  color: #fefefe;
+}
+
+.list-container p .js-delete-btn {
+  background-color: rgb(212, 31, 31);
+}
+
+.list-container p .js-edit-btn {
+  background-color: rgb(73, 212, 31);
+  margin-right: -2rem;
+}
+
+.highlight {
+  border: 2px dotted rgb(64, 133, 194);
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #6e6e6e;
+}
+
+/* ====== Media Queries ====== */
+
+@media screen and (max-width: 1024px){
+  .to-do-app, .list-container {
+    width: 95%;
+  }
+
+  .overlay .filter-options {
+    left: 1.35rem;
+  }
+
+  .list-container .current-filter-span {
+    font-size: 0.75rem;
+  }
+}
+
+@media screen and (max-width: 600px){
+  .to-do-app, .list-container {
+    width: 97%;
+  }
+
+  .overlay .filter-options {
+    left: 0.5rem;
+  }
+}

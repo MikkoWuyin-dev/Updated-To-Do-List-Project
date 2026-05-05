@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My To-Do App</title>
+  <link rel="stylesheet" href="pre-defined-styles.css">
+  <link rel="stylesheet" href="to-do-app.css">
+  <link rel="icon" href="/images/js-icon.png">
+</head>
+<body>
+  <main>
+    <div class="container grid to-do-app">
+      <button class="filter-menu-btn js-menu-btn" type="button" title="Filter your tasks.">
+        <img src="/images/filter-icon.png" alt="A filter icon.">
+      </button>
+      <input type="text" class="js-input task-input" placeholder="Write your task here" title="Type your task here">
+      <input type="date" class="js-date-input task-input" title="Pick the date for your task">
+      <button type="button" class="js-add-btn btn-black">Add</button>
+    </div>
+
+    <div class="overlay js-overlay">
+      <div class="filter-options js-filter-options">
+        <p class="option" data-filter="All">All tasks</p>
+        <p class="option" data-filter="Completed">Completed tasks only</p>
+        <p class="option" data-filter="Active">Active tasks only</p>
+      </div>
+    </div>
+    <p class="js-err-msg err-msg"></p>
+
+    <div class="container list-container">
+      <span class="current-filter-span js-current-filter-span">All Tasks:</span>
+      <p class="empty-msg js-empty-msg"></p>
+      <div class="js-list">
+      </div>
+    </div>
+  </main>  
+
+
+  <script type="module" src="to-do-app.js"></script>
+</body>
+</html>
